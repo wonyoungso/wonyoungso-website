@@ -54,7 +54,7 @@ class Articles extends Component {
               </p>
 
               <p className="profile-paragraph" style={fgStyle}>
-                You can also find my articles on <a href="https://scholar.google.com/citations?user=9S7B4AQAAAAJ" target="_blank" style={{...fgStyle, textDecoration: "underline"}} rel="noreferrer">my Google Scholar profile.</a>
+                You can also find my articles on <a href="https://scholar.google.com/citations?user=bvrCXlgAAAAJ" target="_blank" style={{...fgStyle, textDecoration: "underline"}} rel="noreferrer">my Google Scholar profile.</a>
               </p>
               <div className="l-apple-box">
 
@@ -64,8 +64,24 @@ class Articles extends Component {
               </h3>
 
               <ul className="articles">
+                <li className="article" style={fgStyle}>
+                  <b>So, W.</b>, Holloway, H., & Geller, D. (2026). What Landlords Say They Do: Algorithmic Recommendations and Categorical Screening Criteria. <i>Housing Policy Debate</i>. 1–28. <a href="https://doi.org/10.1080/10511482.2026.2736471" target="_blank" style={fgStyle} rel="noreferrer"><u>https://doi.org/10.1080/10511482.2026.2736471</u></a>
+                </li>
+
+                <li className="article" style={fgStyle}>
+                  <b>So, W.</b> (2026). Housing Reparations: Designing Programs for Reparative Justice. <i>Housing Policy Debate</i>. 1–26. <a href="https://doi.org/10.1080/10511482.2026.2688188" target="_blank" style={fgStyle} rel="noreferrer"><u>https://doi.org/10.1080/10511482.2026.2688188</u></a>
+                </li>
+
+                <li className="article" style={fgStyle}>
+                  <b>So, W.</b>, Gade, A., & Hangen, F. (2026). Choice denied: Impact of income and credit-based tenant screening on the Housing Choice Voucher program. <i>Housing Studies</i>. <i>41</i>(4), 844–869. <a href="https://doi.org/10.1080/02673037.2025.2498385" target="_blank" style={fgStyle} rel="noreferrer"><u>https://doi.org/10.1080/02673037.2025.2498385</u></a>
+                </li>
+
               <li className="article" style={fgStyle}>
-                  <b>So, W.</b> (2024). Race, profit, and algorithms: Neighborhood-level analysis of iBuyers’ profit margin. <i>Journal of Urban Affairs</i>. 1–21. <a href="https://doi.org/10.1080/07352166.2024.2415936" target="_blank" style={fgStyle} rel="noreferrer"><u>https://doi.org/10.1080/07352166.2024.2415936</u></a>
+                  <b>So, W.</b> (2026). Race, profit, and algorithms: Neighborhood-level analysis of iBuyers’ profit margin. <i>Journal of Urban Affairs</i>. <i>48</i>(3), 749–769. <a href="https://doi.org/10.1080/07352166.2024.2415936" target="_blank" style={fgStyle} rel="noreferrer"><u>https://doi.org/10.1080/07352166.2024.2415936</u></a>
+                </li>
+
+                <li className="article" style={fgStyle}>
+                  Aizman, A.*, <b>So, W.</b>*, Navalkha, C., & D’Ignazio, C. (2025). Housing data politics in the United States: Inequitable open data, informal networks, and strategic neutrality. <i>Journal of Urban Affairs</i>. 1–19. <a href="https://doi.org/10.1080/07352166.2025.2554754" target="_blank" style={fgStyle} rel="noreferrer"><u>https://doi.org/10.1080/07352166.2025.2554754</u></a>. *Equal contribution.
                 </li>
 
                 <li className="article" style={fgStyle}>
@@ -99,7 +115,7 @@ class Articles extends Component {
 
 
                 <li className="article" style={fgStyle}>
-                  D’Ignazio, C., Cruxên, I., Val, H.S., Cuba, A.M., García-Montes, M., Fumega, S., Suresh, H., <b>So, W.</b>, 2022. Feminicide and counterdata production: Activist efforts to monitor and challenge gender-related violence, <i>Patterns</i> 3, 100530. <a href="https://doi.org/10.1016/j.patter.2022.100530"  target="_blank" style={fgStyle} rel="noreferrer"><u>https://doi.org/10.1016/j.patter.2022.100530</u></a>
+                  D’Ignazio, C., Cruxên, I., Val, H.S., Cuba, A.M., García-Montes, M., Fumega, S., Suresh, H., <b>So, W.</b>, 2022. Feminicide and counterdata production: Activist efforts to monitor and challenge gender-related violence, <i>Patterns</i> 3(7), 100530. <a href="https://doi.org/10.1016/j.patter.2022.100530"  target="_blank" style={fgStyle} rel="noreferrer"><u>https://doi.org/10.1016/j.patter.2022.100530</u></a>
                 </li>
 
                 <li className="article" style={fgStyle}>
@@ -116,7 +132,7 @@ class Articles extends Component {
                 </li>
 
                 <li className="article" style={fgStyle}>
-                  <b>So, W.</b>, Bogucka, E.P., Scepanovic, S., Joglekar, S., Zhou, K., Quercia, D., 2020. Humane Visual AI: Telling the Stories Behind a Medical Condition, <i>IEEE Transactions on Visualization and Computer Graphics</i> 27, 678–688. <a href="https://doi.org/10.1109/TVCG.2020.3030391"  target="_blank" style={fgStyle} rel="noreferrer"><u>https://doi.org/10.1109/TVCG.2020.3030391</u></a>
+                  <b>So, W.</b>, Bogucka, E.P., Scepanovic, S., Joglekar, S., Zhou, K., Quercia, D., 2021. Humane Visual AI: Telling the Stories Behind a Medical Condition, <i>IEEE Transactions on Visualization and Computer Graphics</i> 27(2), 678–688. <a href="https://doi.org/10.1109/TVCG.2020.3030391"  target="_blank" style={fgStyle} rel="noreferrer"><u>https://doi.org/10.1109/TVCG.2020.3030391</u></a>
                   <ul>
                     <li className="sub-article" style={fgStyle}>
                     <Link to="/humane-ai-for-health" style={fgStyle} rel="noreferrer"><u>Project Page</u></Link>, <a href="https://www.youtube.com/watch?v=YCmPjt_2DMo" target="_blank" style={fgStyle} rel="noreferrer"><u>1-min Video</u></a>
@@ -126,7 +142,7 @@ class Articles extends Component {
 
 
                 <li className="article" style={fgStyle}>
-                  Bogucka, E.P., Constantinides, M., Aiello, L.M., Quercia, D., <b>So, W.</b>, Bancilhon, M., 2020. Cartographic Design of Cultural Maps, <i>IEEE Computer Graphics and Applications</i> 40, 12–20. <a href="https://doi.org/10.1109/MCG.2020.3026596"  target="_blank" style={fgStyle} rel="noreferrer"><u>https://doi.org/10.1109/MCG.2020.3026596</u></a>
+                  Bogucka, E.P., Constantinides, M., Aiello, L.M., Quercia, D., <b>So, W.</b>, Bancilhon, M., 2020. Cartographic Design of Cultural Maps, <i>IEEE Computer Graphics and Applications</i> 40(6), 12–20. <a href="https://doi.org/10.1109/MCG.2020.3026596"  target="_blank" style={fgStyle} rel="noreferrer"><u>https://doi.org/10.1109/MCG.2020.3026596</u></a>
                 </li> 
               </ul>
 
@@ -142,7 +158,15 @@ class Articles extends Component {
               <ul className="articles">
                 
                 <li className="article" style={fgStyle}>
+                  Aizman, A.*, <b>So, W.</b>*, Navalkha, C., & D’Ignazio, C. (2026). Inequitable openness, informal networks and strategic neutrality of housing data. In: <i>The Data Politics of Housing, Property and Planning</i>, pp. 174–187. Policy Press. <a href="https://doi.org/10.51952/9781447379362.ch012" target="_blank" style={fgStyle} rel="noreferrer"><u>https://doi.org/10.51952/9781447379362.ch012</u></a>. *Equal contribution.
+                </li>
+
+                <li className="article" style={fgStyle}>
                   D’Ignazio, C., <b>So, W.</b>, Ntim-Addae, N., 2022. <a href="https://www.taylorfrancis.com/chapters/edit/10.4324/9781003112464-20/audit-catherine-ignazio-wonyoung-nicole-ntim-addae"  target="_blank" style={fgStyle} rel="noreferrer"><u>The Audit: Perils and possibilities for contesting oppression in the heritage landscape,</u></a> in: <i>The Routledge Handbook of Architecture, Urban Space and Politics</i>, Volume I. Routledge.
+                </li>
+
+                <li className="article" style={fgStyle}>
+                  Kang, E., & <b>So, W.</b>, 2018. <a href="https://actar.com/product/imminent-commons-live-from-seoul/" target="_blank" style={fgStyle} rel="noreferrer"><u>Seoul Libre Maps.</u></a> In: <i>Imminent Commons: Live from Seoul</i>. Actar Publishers. New York, NY.
                 </li>
 
                 <li className="article" style={fgStyle}>
@@ -196,11 +220,8 @@ class Articles extends Component {
 
                 <li className="article" style={fgStyle}>
                   <b>So, W.</b> 2017. <a href="https://medium.com/@wonyoungso/urban-data-visualzation-31a4766979b1" target="_blank" style={fgStyle} rel="noreferrer"><u>Urban Data Visualization.</u></a> <i>May 2017 Landscape Architecture Korea,</i> Seoul, Korea.
-                </li> 
+                </li>
 
-                <li className="article" style={fgStyle}>
-                  <b>So, W.</b> 2017. <a href="https://actar.com/product/imminent-commons-live-from-seoul/" target="_blank" style={fgStyle} rel="noreferrer"><u>Seoul Libre Maps.</u></a> In: <i>Imminent Commons: Live from Seoul</i>. Actar Publishers. New York, NY.
-                </li> 
         
 
               </ul>

@@ -37,6 +37,9 @@ class Header extends Component {
           <Link to="/projects/grid" className="menu__link" style={fgStyle}>
             Projects
           </Link>
+          <a href="https://r-t-lab.org" target="_blank" rel="noreferrer" className="menu__link" style={fgStyle}>
+            RTLab
+          </a>
           <a href="/so_cv_mostrecent.pdf" target="_blank" className="menu__link" style={fgStyle}>
             CV
           </a>

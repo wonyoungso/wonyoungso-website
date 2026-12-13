@@ -62,7 +62,7 @@ class Firstpage extends Component {
                 }}
                 className="profile-photo" src="/so_wonyoung_headshot_cropped.jpg" alt="Headshot of Wonyoung So. A medium-skinned Asian man with short black hair wearing a light green shirt. Trees and other greenery are behind him."/>
               <p className="profile-paragraph" style={fgStyle}>
-                Welcome! I am an Assistant Professor of Urban Technology at the Taubman College of Architecture and Urban Planning at University of Michigan–Ann Arbor. I work at the intersection of urban planning, critical data studies, and data visualization to study how access to resources and opportunities over space and place is mediated by data and technology, with a particular focus on housing. 
+                Welcome! I am an Assistant Professor of Urban Technology at the Taubman College of Architecture and Urban Planning at University of Michigan–Ann Arbor, where I direct the <a href="https://r-t-lab.org" style={{...fgStyle, textDecoration: "underline"}} target="_blank" rel="noreferrer">Reparative Technology Lab</a>. I am also a <a href="https://just-tech.ssrc.org/our-network/wonyoung-so/" style={{...fgStyle, textDecoration: "underline"}} target="_blank" rel="noreferrer">2027 Just Tech Fellow</a> with the Social Science Research Council. I work at the intersection of urban planning, critical data studies, and data visualization to study how access to resources and opportunities over space and place is mediated by data and technology, with a particular focus on housing. 
               </p>
 
               <p className="profile-paragraph" style={fgStyle}>
