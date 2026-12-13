@@ -2,7 +2,7 @@ import React from 'react';
 import _ from 'lodash';
 // import { DuotoneImage } from 'react-duotone';
 import { connect } from 'react-redux';
-var tinycolor = require("tinycolor2");
+import tinycolor from 'tinycolor2';
 
 
 

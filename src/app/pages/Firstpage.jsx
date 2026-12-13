@@ -1,8 +1,7 @@
 import React, { Component } from 'react';
 import { connect } from 'react-redux';
 import { ProjectsList, ProjectsGrid } from '../components';
-import { Link } from 'react-router-dom';
-import _ from 'lodash';
+import { Link } from 'react-router';
 
 
 class Firstpage extends Component {
@@ -25,7 +24,7 @@ class Firstpage extends Component {
       borderColor: this.props.colors.fgColor
     }; 
 
-    let isGrid = this.props.match.path === "/projects/grid" || this.props.match.path === "/" || _.isUndefined(this.props.match.path);
+    let { isGrid } = this.props;
     return (
       <>
         <div className="container--firstpage">

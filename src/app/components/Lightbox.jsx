@@ -36,6 +36,7 @@ class Lightbox extends Component {
   }
 
   handlePrevClick(e){
+    e?.preventDefault();
     let { lightbox, project } = this.props;
 
     this.props.dispatch(changeLightbox({
@@ -45,6 +46,7 @@ class Lightbox extends Component {
   }
 
   handleNextClick(e){
+    e?.preventDefault();
     let { lightbox, project } = this.props;
 
     this.props.dispatch(changeLightbox({
@@ -54,6 +56,7 @@ class Lightbox extends Component {
   }
 
   handleCloseClick(e){
+    e.preventDefault();
     this.props.dispatch(changeLightbox(null));
   }
 
@@ -76,13 +79,13 @@ class Lightbox extends Component {
           <img src={project.pictures[lightbox.currentIdx].url.original} />
         </div>
         <div className="lightbox__prev-area" style={bgStyle}>
-          <a href="javascript:void(0);" onClick={this.handlePrevClick.bind(this)} style={fgStyle}>←</a>
+          <a href="#" onClick={this.handlePrevClick.bind(this)} style={fgStyle}>←</a>
         </div>
         <div className="lightbox__next-area" style={bgStyle}>
-          <a href="javascript:void(0);" onClick={this.handleNextClick.bind(this)} style={fgStyle}>→</a>
+          <a href="#" onClick={this.handleNextClick.bind(this)} style={fgStyle}>→</a>
         </div>
         <div className="lightbox__close-area">
-          <a href="javascript:void(0);" onClick={this.handleCloseClick.bind(this)}>
+          <a href="#" onClick={this.handleCloseClick.bind(this)}>
             <svg width="16px" height="16px" viewBox="0 0 16 16">
               <path d="M0.5,0.5 L15.0773797,15.0773797" id="Line-Copy" stroke={colors.fgColor}></path>
               <path d="M0.5,0.5 L15.0773797,15.0773797" id="Line-Copy-2" stroke={colors.fgColor} transform="translate(8.000000, 8.000000) scale(-1, 1) translate(-8.000000, -8.000000) "></path>

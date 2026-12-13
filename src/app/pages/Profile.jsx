@@ -1,7 +1,7 @@
 import React, { Component } from 'react';
 import { connect } from 'react-redux';
 
-var tinycolor = require("tinycolor2");
+import tinycolor from 'tinycolor2';
 class Firstpage extends Component {
   constructor(props){
     super(props);
@@ -12,10 +12,6 @@ class Firstpage extends Component {
 
   componentDidMount(){
   }
-
-  componentWillReceiveProps(newProps){
-  }
-
 
   handleMouseOver(e){
     this.setState({

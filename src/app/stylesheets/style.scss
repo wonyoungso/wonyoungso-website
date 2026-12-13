@@ -1,6 +1,6 @@
-@import 'reset';
-@import 'fonts';
-@import url(//spoqa.github.io/spoqa-han-sans/css/SpoqaHanSans-kr.css);
+@use 'reset';
+@use 'fonts';
+@import url(https://spoqa.github.io/spoqa-han-sans/css/SpoqaHanSans-kr.css);
 
 $requested_color: #D0021B;
 $text_color: #FFFFFF;
