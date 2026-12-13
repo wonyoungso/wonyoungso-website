@@ -1,16 +1,10 @@
 import React, { Component } from 'react';
 import { connect } from 'react-redux';
-import { Link } from 'react-router-dom';
-import { ArticlesList } from '../components';
+import { Link } from 'react-router';
 class Articles extends Component {
 
   componentDidMount(){
   }
-
-  componentWillReceiveProps(newProps){
-
-  }
-
 
   render() {
 

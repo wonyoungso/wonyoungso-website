@@ -11,10 +11,6 @@ class ProjectPictures extends Component {
     // this.setColor(this.props);
   }
 
-  componentWillReceiveProps(newProps){
-    // this.setColor(newProps);
-  }
-
   setColor(props){
 
     // let { pictures } = props;

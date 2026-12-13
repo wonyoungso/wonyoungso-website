@@ -4,7 +4,7 @@ import _ from 'lodash';
 import { changeProject, changeColors } from '../actions';
 import { ProjectPictures, Lightbox } from '../components';
 import works from '../data/works';
-import { withRouter } from 'react-router';
+import { useParams } from 'react-router';
 
 class Project extends Component {
   componentDidMount() {
@@ -16,8 +16,9 @@ class Project extends Component {
 
   loadData(props){
 
-    let workData  = _.find(works.works, w => w.permalink === this.props.match.params.permalink);
-    
+    let workData  = _.find(works.works, w => w.permalink === this.props.permalink);
+    if (!workData) return;
+
     this.props.dispatch(changeProject(workData));
         
     this.props.dispatch(changeColors({
@@ -123,4 +124,10 @@ let mapStateToProps = state => {
   };
 };
 
-export default withRouter(connect(mapStateToProps)(Project));
+const ConnectedProject = connect(mapStateToProps)(Project);
+
+// Keyed by permalink so moving between projects remounts and reloads.
+export default function ProjectRoute() {
+  const { permalink } = useParams();
+  return <ConnectedProject key={permalink} permalink={permalink} />;
+}

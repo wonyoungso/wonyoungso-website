@@ -3,15 +3,13 @@ import { connect } from 'react-redux';
 import { windowResize, changeProjects, changeArticles } from './actions';
 import { Header, Footer } from './components';
 import _ from 'lodash';
-import { Route, Switch } from 'react-router-dom';
+import { Route, Routes } from 'react-router';
 import works from './data/works';
 import Firstpage from './pages/Firstpage';
 import Profile from './pages/Profile';
 import Project from './pages/Project';
 import Articles from './pages/Articles';
-import { withRouter } from 'react-router';
 import "./stylesheets/style.scss";
-// import { getSiteMap } from './utils';
 
 class Main extends Component {
   
@@ -33,22 +31,20 @@ class Main extends Component {
     
   }
 
-  render() {  
-    let isProject = !_.isUndefined(this.props.match.params.permalink);
-
+  render() {
     return (
       <section>
-        <Header isProject={isProject} />
+        <Header />
 
-        <Switch>
-          <Route exact path="/" component={Profile} />
-          <Route exact path="/projects/grid" component={Firstpage} />
-          <Route exact path="/projects/list" component={Firstpage} />
-          <Route exact path="/projects" component={Firstpage} />
-          <Route exact path="/publications" component={Articles} />
-          <Route exact path="/:permalink" component={Project} />
-        </Switch>
-        
+        <Routes>
+          <Route path="/" element={<Profile />} />
+          <Route path="/projects/grid" element={<Firstpage isGrid />} />
+          <Route path="/projects/list" element={<Firstpage />} />
+          <Route path="/projects" element={<Firstpage />} />
+          <Route path="/publications" element={<Articles />} />
+          <Route path="/:permalink" element={<Project />} />
+        </Routes>
+
         <Footer />
       </section>
     );
@@ -59,4 +55,4 @@ let mapStateToProps = (state) => {
   return state;
 }
 
-export default withRouter(connect(mapStateToProps)(Main));
+export default connect(mapStateToProps)(Main);
